@@ -3,4 +3,7 @@ dist
 *.log
 dist-web
 .vercel
+!.env.example
+!.env.sample
+!.env.template
 config.bat
